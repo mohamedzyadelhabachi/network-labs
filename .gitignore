@@ -1,0 +1,16 @@
+# Windows & Packet Tracer temp files
+Thumbs.db
+*.bak
+*.tmp
+*_autosave.*
+
+# Large VM files & vendor images (never upload)
+*.iso
+*.vdi
+*.vmdk
+*.ova
+*.bin
+*.ios
+*.pcapng
+*.ovpn
+*.key
