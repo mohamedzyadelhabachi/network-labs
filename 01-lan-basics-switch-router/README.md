@@ -25,13 +25,11 @@ Basic single-LAN Packet Tracer lab verifying manual cabling, baseline Cisco IOS 
 
 ## Verification Screenshots
 ### Ping Test
-![Ping Test](screenshots/ping-test.png)
+![Ping Test](screenshots/01-lan-basics-switch-routerscreenshotsping-test.png)
 
 ### R1 Configuration
-![R1 Configuration](screenshots/R1.png)
+![R1 Configuration](screenshots/01-lan-basics-switch-routerscreenshotsR1.png)
 
-### SW1 Configuration
-![SW1 Configuration](screenshots/SW1.png)
 
 ## Lab Files
 - Packet Tracer topology: [`01-lan-basics-switch-router.pkt`](01-lan-basics-switch-router.pkt)
