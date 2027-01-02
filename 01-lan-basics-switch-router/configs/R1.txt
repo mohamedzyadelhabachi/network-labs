@@ -1,0 +1,11 @@
+enable
+configure terminal
+hostname R1
+banner motd #Authorized access only - Lab 01#
+interface GigabitEthernet0/0/0
+ description LAN Link to SW1 (192.168.10.0/24)
+ ip address 192.168.10.1 255.255.255.0
+ no shutdown
+exit
+end
+copy running-config startup-config
