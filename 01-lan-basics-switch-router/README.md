@@ -34,3 +34,4 @@ Basic single-LAN Packet Tracer lab verifying manual cabling, baseline Cisco IOS 
 ## Lab Files
 - Packet Tracer topology: [`01-lan-basics-switch-router.pkt`](01-lan-basics-switch-router.pkt)
 - Exported router config: [`configs/R1.txt`](configs/R1.txt)
+- Exported switch config: [`configs/SW1.txt`](configs/SW1.txt)
